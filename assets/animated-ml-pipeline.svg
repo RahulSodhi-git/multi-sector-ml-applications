@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 270" role="img" aria-labelledby="title desc">
+  <title id="title">Animated multi-sector machine-learning pipeline</title>
+  <desc id="desc">Data flows through preparation and branches into healthcare, battery, and real-estate machine-learning models.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#071426"/>
+      <stop offset="0.5" stop-color="#111946"/>
+      <stop offset="1" stop-color="#071426"/>
+    </linearGradient>
+    <linearGradient id="flow" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#4de2ff"/><stop offset="0.5" stop-color="#8b7cff"/><stop offset="1" stop-color="#ffc45b"/>
+    </linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1200" height="270" rx="24" fill="url(#bg)"/>
+  <g fill="none" stroke="url(#flow)" stroke-width="4" stroke-linecap="round" filter="url(#glow)">
+    <path d="M190 135H380H520" stroke-dasharray="12 12"><animate attributeName="stroke-dashoffset" from="48" to="0" dur="2s" repeatCount="indefinite"/></path>
+    <path d="M680 135C760 135 760 55 835 55H930" stroke-dasharray="12 12"><animate attributeName="stroke-dashoffset" from="48" to="0" dur="2s" repeatCount="indefinite"/></path>
+    <path d="M680 135H930" stroke-dasharray="12 12"><animate attributeName="stroke-dashoffset" from="48" to="0" dur="2s" repeatCount="indefinite"/></path>
+    <path d="M680 135C760 135 760 215 835 215H930" stroke-dasharray="12 12"><animate attributeName="stroke-dashoffset" from="48" to="0" dur="2s" repeatCount="indefinite"/></path>
+  </g>
+  <g font-family="Arial, sans-serif" text-anchor="middle">
+    <g transform="translate(110 95)"><rect width="160" height="80" rx="18" fill="#102b45" stroke="#4de2ff"/><text x="80" y="34" fill="#fff" font-size="19" font-weight="700">SECTOR DATA</text><text x="80" y="59" fill="#9fdcec" font-size="14">CSV · XLSX · signals</text></g>
+    <g transform="translate(380 95)"><rect width="180" height="80" rx="18" fill="#201d50" stroke="#8b7cff"/><text x="90" y="34" fill="#fff" font-size="19" font-weight="700">PREPARE</text><text x="90" y="59" fill="#c5beff" font-size="14">clean · encode · engineer</text></g>
+    <g transform="translate(520 90)"><circle cx="80" cy="45" r="68" fill="#172354" stroke="#a690ff"/><text x="80" y="39" fill="#fff" font-size="20" font-weight="700">LEARN</text><text x="80" y="64" fill="#c5beff" font-size="14">train · validate</text><circle cx="80" cy="45" r="75" fill="none" stroke="#8b7cff" opacity=".55"><animate attributeName="r" values="70;82;70" dur="3s" repeatCount="indefinite"/><animate attributeName="opacity" values=".6;.1;.6" dur="3s" repeatCount="indefinite"/></circle></g>
+    <g transform="translate(930 20)"><rect width="220" height="70" rx="17" fill="#0e3448" stroke="#4de2ff"/><text x="110" y="30" fill="#fff" font-size="18" font-weight="700">HEALTHCARE</text><text x="110" y="53" fill="#a8efff" font-size="13">XGBoost classification</text></g>
+    <g transform="translate(930 100)"><rect width="220" height="70" rx="17" fill="#173e31" stroke="#55e68a"/><text x="110" y="30" fill="#fff" font-size="18" font-weight="700">BATTERIES</text><text x="110" y="53" fill="#aef2c6" font-size="13">anomaly ensemble</text></g>
+    <g transform="translate(930 180)"><rect width="220" height="70" rx="17" fill="#4a3218" stroke="#ffc45b"/><text x="110" y="30" fill="#fff" font-size="18" font-weight="700">REAL ESTATE</text><text x="110" y="53" fill="#ffe0a6" font-size="13">stacked regression</text></g>
+  </g>
+</svg>

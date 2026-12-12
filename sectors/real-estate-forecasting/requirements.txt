@@ -1,0 +1,10 @@
+catboost>=1.2
+jupyter>=1.0
+lightgbm>=4.3
+matplotlib>=3.8
+numpy>=1.26
+optuna>=3.6
+pandas>=2.2
+scikit-learn>=1.4
+seaborn>=0.13
+xgboost>=2.0
